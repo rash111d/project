@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Movie Mood</title>
+<link rel="stylesheet" href="ppp.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+<aside class="sidebar">
+<h1 class="logo">MOVIE<br><span>MOOD</span></h1>
+<nav class="menu">
+<button class="menu-btn active" data-page="home">Home</button>
+<button class="menu-btn" data-page="search">Search</button>
+<button class="menu-btn" data-page="favorites">Favorites</button>
+<button class="menu-btn" data-page="profile">Profile</button>
+</nav>
+</aside>
+
+<main class="content">
+
+<section class="page active" id="home">
+<div class="mood">
+<div class="mood-text">
+<h2>WHAT'S<br><span>the mood</span><br>like today?</h2>
+</div>
+<div class="mood-cards">
+<div class="mood-card happy">😄</div>
+<div class="mood-card angry">😡</div>
+<div class="mood-card sad">😢</div>
+</div>
+</div>
+
+<h3 class="section-title">New</h3>
+<div class="movies"></div>
+</section>
+
+<section class="page" id="search">
+<h2>Search</h2>
+<input class="search" placeholder="Search movies...">
+<div class="movies"></div>
+</section>
+
+<section class="page" id="favorites">
+<h2>Favorites</h2>
+<div class="movies"></div>
+</section>
+
+<section class="page" id="profile">
+<h2>Profile</h2>
+<input id="username" placeholder="Enter your name">
+<button id="saveNameBtn">Save</button>
+<p id="greeting"></p>
+</section>
+
+</main>
+
+</div>
+
+</body>
+</html>
